@@ -1,0 +1,30 @@
+[
+    {
+        "name": "\ud83e\udec2 - DEDUP: \ud83c\udfaf MinHash stage 2",
+        "time_stats": {
+            "total": 0.031189619000087987,
+            "n": 4,
+            "mean": 0.007797404750021997,
+            "variance": 1.7486444073422796e-07,
+            "std_dev": 0.00041816795756517255,
+            "min": 0.007320151999920199,
+            "max": 0.008195438999791804,
+            "total_human": "0.03 seconds",
+            "mean_human": "7.80 milliseconds",
+            "std_dev_human": "0.42 milliseconds",
+            "min_human": "7.32 milliseconds",
+            "max_human": "8.20 milliseconds",
+            "global_mean": 0.007797404750021997,
+            "global_mean_human": "0.01 seconds",
+            "global_min": 0.007320151999920199,
+            "global_min_human": "0.01 seconds",
+            "global_max": 0.008195438999791804,
+            "global_max_human": "0.01 seconds",
+            "global_std_dev": 0.00041816795756517255,
+            "global_std_dev_human": "0 seconds"
+        },
+        "stats": {
+            "total_matches": 68
+        }
+    }
+]

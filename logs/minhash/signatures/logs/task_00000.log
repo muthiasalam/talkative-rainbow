@@ -1,0 +1,20 @@
+2025-10-15 11:39:35.105 | INFO     | datatrove.utils.logging:add_task_logger:58 - Launching pipeline for rank=0
+2025-10-15 11:39:35.107 | INFO     | datatrove.utils.logging:log_pipeline:90 - 
+--- 🛠️ PIPELINE 🛠
+📖 - READER: 🐿 Jsonl
+🫂 - DEDUP: 🎯 MinHash stage 1
+2025-10-15 11:39:35.110 | INFO     | datatrove.pipeline.readers.base:read_files_shard:201 - Reading input file 00000.jsonl.gz, 1/1
+2025-10-15 11:39:47.810 | INFO     | datatrove.pipeline.dedup.minhash:run:262 - Sorting buckets...
+2025-10-15 11:39:47.823 | SUCCESS  | datatrove.executor.base:_run_for_rank:98 - Processing done for rank=0
+2025-10-15 11:39:47.826 | INFO     | datatrove.executor.base:_run_for_rank:104 - 
+
+📉📉📉 Stats: Task 0 📉📉📉
+
+Total Runtime: 12.77 seconds
+
+📖 - READER: 🐿 Jsonl
+    Runtime: (0.41%) 0.05 seconds [0.06 milliseconds±0.03 milliseconds/doc]
+    Stats: {input_files: 1, doc_len: 2895508 [min=144, max=96973, 3579.12±5865/doc], documents: 809 [809.00/input_file]}
+🫂 - DEDUP: 🎯 MinHash stage 1
+    Runtime: (99.59%) 12.71 seconds [12 seconds and 714.87 milliseconds±0 milliseconds/doc]
+    Stats: {total: 809}

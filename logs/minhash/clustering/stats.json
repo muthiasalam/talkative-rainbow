@@ -1,0 +1,28 @@
+[
+    {
+        "name": "\ud83e\udec2 - DEDUP: \ud83c\udfaf MinHash stage 3",
+        "time_stats": {
+            "total": 0.009150089000286243,
+            "mean": 0.009150089000286243,
+            "total_human": "0.01 seconds",
+            "mean_human": "9.15 milliseconds",
+            "std_dev_human": "0 milliseconds",
+            "min_human": "9.15 milliseconds",
+            "max_human": "9.15 milliseconds"
+        },
+        "stats": {
+            "duplicates": 42,
+            "cluster_size": {
+                "total": 42,
+                "n": 15,
+                "mean": 2.8,
+                "variance": 2.1714285714285717,
+                "std_dev": 1.4735767952260146,
+                "min": 2,
+                "max": 7,
+                "unit": "cluster"
+            },
+            "to_remove": 27
+        }
+    }
+]

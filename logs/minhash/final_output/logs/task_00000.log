@@ -1,0 +1,31 @@
+2025-10-15 11:39:48.831 | INFO     | datatrove.utils.logging:add_task_logger:58 - Launching pipeline for rank=0
+2025-10-15 11:39:48.834 | INFO     | datatrove.utils.logging:log_pipeline:90 - 
+--- 🛠️ PIPELINE 🛠
+📖 - READER: 🐿 Jsonl
+🔢 - TOKENIZER: 📊 Counter
+🫂 - DEDUP: 🎯 MinHash stage 4
+✂️ - FORMAT: 📞 PII
+💽 - WRITER: 🐿 Jsonl
+2025-10-15 11:39:48.837 | INFO     | datatrove.pipeline.readers.base:read_files_shard:201 - Reading input file 00000.jsonl.gz, 1/1
+2025-10-15 11:39:52.271 | SUCCESS  | datatrove.executor.base:_run_for_rank:98 - Processing done for rank=0
+2025-10-15 11:39:52.275 | INFO     | datatrove.executor.base:_run_for_rank:104 - 
+
+📉📉📉 Stats: Task 0 📉📉📉
+
+Total Runtime: 3.31 seconds
+
+📖 - READER: 🐿 Jsonl
+    Runtime: (0.65%) 0.02 seconds [0.03 milliseconds±0.05 milliseconds/doc]
+    Stats: {input_files: 1, doc_len: 2895508 [min=144, max=96973, 3579.12±5865/doc], documents: 809 [809.00/input_file]}
+🔢 - TOKENIZER: 📊 Counter
+    Runtime: (75.20%) 2.49 seconds [2 seconds and 489.07 milliseconds±0 milliseconds/batch]
+    Stats: {tokens: 612156 [min=41, max=22272, 756.68±1247/doc]}
+🫂 - DEDUP: 🎯 MinHash stage 4
+    Runtime: (0.11%) 0 seconds [0.01 milliseconds±0 milliseconds/doc]
+    Stats: {total: 809, forwarded: 782, dropped: 27}
+✂️ - FORMAT: 📞 PII
+    Runtime: (14.04%) 0.46 seconds [0.59 milliseconds±0.99 milliseconds/doc]
+    Stats: {total: 782}
+💽 - WRITER: 🐿 Jsonl
+    Runtime: (10.00%) 0.33 seconds [0.42 milliseconds±1.07 milliseconds/doc]
+    Stats: {XXXXX.jsonl.gz: 782, total: 782, doc_len: 2864332 [min=144, max=96965, 3662.83±5946/doc], doc_len_tokens: 605853 [min=41, max=22272, 774.75±1264/doc]}

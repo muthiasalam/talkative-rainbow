@@ -1,0 +1,283 @@
+[
+    {
+        "name": "\ud83d\udcd6 - READER: \ud83d\udc3f Jsonl",
+        "time_stats": {
+            "total": 0.8168325049989562,
+            "n": 10000,
+            "mean": 8.16832504998957e-05,
+            "variance": 5.452349741682824e-08,
+            "std_dev": 0.00023350267111283383,
+            "min": 1.0124000027644797e-05,
+            "max": 0.0077299199999743,
+            "total_human": "0.82 seconds",
+            "mean_human": "0.08 milliseconds",
+            "std_dev_human": "0.23 milliseconds",
+            "min_human": "0.01 milliseconds",
+            "max_human": "7.73 milliseconds"
+        },
+        "stats": {
+            "input_files": 1,
+            "doc_len": {
+                "total": 71762190,
+                "n": 10000,
+                "mean": 7176.218999999992,
+                "variance": 488703935.0955486,
+                "std_dev": 22106.649115041128,
+                "min": 3,
+                "max": 709498
+            },
+            "documents": {
+                "total": 10000,
+                "mean": 10000.0,
+                "unit": "input_file"
+            }
+        }
+    },
+    {
+        "name": "\ud83d\udd3b - FILTER: \ud83d\ude08 Url-filter",
+        "time_stats": {
+            "total": 5.271690991003993,
+            "n": 10000,
+            "mean": 0.0005271690991004003,
+            "variance": 0.0016372381013096756,
+            "std_dev": 0.04046279898017036,
+            "min": 2.4123000002873596e-05,
+            "max": 4.04639104499995,
+            "total_human": "5.27 seconds",
+            "mean_human": "0.53 milliseconds",
+            "std_dev_human": "40.46 milliseconds",
+            "min_human": "0.02 milliseconds",
+            "max_human": "4 seconds and 46.39 milliseconds"
+        },
+        "stats": {
+            "total": 10000,
+            "forwarded": 9909,
+            "doc_len": {
+                "total": 71149424,
+                "n": 9909,
+                "mean": 7180.282975073153,
+                "variance": 491117677.8373573,
+                "std_dev": 22161.175010304785,
+                "min": 3,
+                "max": 709498
+            },
+            "dropped": 91,
+            "dropped_domain": 58,
+            "dropped_hard_blacklisted": 23,
+            "dropped_soft_blacklisted": 3,
+            "dropped_blacklisted_subword": 4,
+            "dropped_subdomain": 3
+        }
+    },
+    {
+        "name": "\ud83d\udd3b - FILTER: \ud83c\udf0d Language ID",
+        "time_stats": {
+            "total": 22.536043376996645,
+            "n": 9909,
+            "mean": 0.0022743004719948147,
+            "variance": 0.00015796231709293992,
+            "std_dev": 0.012568306055031439,
+            "min": 6.450599994423101e-05,
+            "max": 1.0667420570000559,
+            "total_human": "22.54 seconds",
+            "mean_human": "2.27 milliseconds",
+            "std_dev_human": "12.57 milliseconds",
+            "min_human": "0.07 milliseconds",
+            "max_human": "1 second and 66.74 milliseconds"
+        },
+        "stats": {
+            "total": 9909,
+            "forwarded": 3224,
+            "doc_len": {
+                "total": 17375661,
+                "n": 3224,
+                "mean": 5389.473014888347,
+                "variance": 87943256.53727987,
+                "std_dev": 9377.806595216169,
+                "min": 7,
+                "max": 152946
+            },
+            "dropped": 6685
+        }
+    },
+    {
+        "name": "\ud83d\udd3b - FILTER: \ud83d\udc6f Gopher Repetition",
+        "time_stats": {
+            "total": 68.29192818400713,
+            "n": 3224,
+            "mean": 0.021182359858563003,
+            "variance": 0.03580421191002538,
+            "std_dev": 0.18922000927498492,
+            "min": 1.5964999988682393e-05,
+            "max": 10.560414399000024,
+            "total_human": "1 minute and 8.29 seconds",
+            "mean_human": "21.18 milliseconds",
+            "std_dev_human": "189.22 milliseconds",
+            "min_human": "0.02 milliseconds",
+            "max_human": "10 seconds and 560.41 milliseconds"
+        },
+        "stats": {
+            "total": 3224,
+            "forwarded": 1816,
+            "doc_len": {
+                "total": 9341341,
+                "n": 1816,
+                "mean": 5143.910242290733,
+                "variance": 67039367.94951491,
+                "std_dev": 8187.757198984036,
+                "min": 7,
+                "max": 152946
+            },
+            "dropped": 1408,
+            "dropped_top_2_gram": 30,
+            "dropped_dup_line_frac": 720,
+            "dropped_top_4_gram": 307,
+            "dropped_dup_line_char_frac": 66,
+            "dropped_duplicated_5_n_grams": 168,
+            "dropped_top_3_gram": 45,
+            "dropped_duplicated_9_n_grams": 13,
+            "dropped_duplicated_6_n_grams": 23,
+            "dropped_duplicated_7_n_grams": 16,
+            "dropped_duplicated_8_n_grams": 7,
+            "dropped_duplicated_10_n_grams": 13
+        }
+    },
+    {
+        "name": "\ud83d\udd3b - FILTER: \ud83e\udd47 Gopher Quality",
+        "time_stats": {
+            "total": 3.156817393996789,
+            "n": 1816,
+            "mean": 0.0017383355693814917,
+            "variance": 6.220177708325725e-06,
+            "std_dev": 0.0024940284096869715,
+            "min": 5.921999900238006e-06,
+            "max": 0.03865717999997287,
+            "total_human": "3.16 seconds",
+            "mean_human": "1.74 milliseconds",
+            "std_dev_human": "2.49 milliseconds",
+            "min_human": "0.01 milliseconds",
+            "max_human": "38.66 milliseconds"
+        },
+        "stats": {
+            "total": 1816,
+            "dropped": 617,
+            "dropped_gopher_below_alpha_threshold": 525,
+            "forwarded": 1199,
+            "doc_len": {
+                "total": 7003470,
+                "n": 1199,
+                "mean": 5841.092577147624,
+                "variance": 76225623.56988646,
+                "std_dev": 8730.72869638534,
+                "min": 286,
+                "max": 152946
+            },
+            "dropped_gopher_enough_stop_words": 13,
+            "dropped_gopher_short_doc": 76,
+            "dropped_gopher_too_many_end_ellipsis": 3
+        }
+    },
+    {
+        "name": "\ud83d\udd3b - FILTER: \u26f0 C4 Quality",
+        "time_stats": {
+            "total": 21.19355810600223,
+            "n": 1199,
+            "mean": 0.017676028445373002,
+            "variance": 0.0008360025903635819,
+            "std_dev": 0.02891370938436613,
+            "min": 6.686599999738974e-05,
+            "max": 0.5183384869999372,
+            "total_human": "21.19 seconds",
+            "mean_human": "17.68 milliseconds",
+            "std_dev_human": "28.91 milliseconds",
+            "min_human": "0.07 milliseconds",
+            "max_human": "518.34 milliseconds"
+        },
+        "stats": {
+            "line-total": 142276,
+            "line-filter-no_terminal_punc": 122900,
+            "line-kept": 18529,
+            "total": 1199,
+            "dropped": 246,
+            "dropped_too_few_sentences": 234,
+            "line-filter-too_few_words": 534,
+            "forwarded": 953,
+            "doc_len": {
+                "total": 3505228,
+                "n": 953,
+                "mean": 3678.098635886675,
+                "variance": 33014505.460848983,
+                "std_dev": 5745.825046139935,
+                "min": 144,
+                "max": 96973
+            },
+            "line-filter-policy": 221,
+            "line-filter-javascript": 80,
+            "dropped_curly_bracket": 12
+        }
+    },
+    {
+        "name": "\ud83d\udd3b - FILTER: \ud83c\udf77 FineWeb Quality",
+        "time_stats": {
+            "total": 11.635568078997494,
+            "n": 953,
+            "mean": 0.012209410366209324,
+            "variance": 0.00035334476345888044,
+            "std_dev": 0.0187974669426197,
+            "min": 1.770100004705455e-05,
+            "max": 0.28848949100006394,
+            "total_human": "11.64 seconds",
+            "mean_human": "12.21 milliseconds",
+            "std_dev_human": "18.80 milliseconds",
+            "min_human": "0.02 milliseconds",
+            "max_human": "288.49 milliseconds"
+        },
+        "stats": {
+            "total": 953,
+            "forwarded": 809,
+            "doc_len": {
+                "total": 2895508,
+                "n": 809,
+                "mean": 3579.1199011124854,
+                "variance": 34403302.24426935,
+                "std_dev": 5865.432826677785,
+                "min": 144,
+                "max": 96973
+            },
+            "dropped": 144,
+            "dropped_short_line_ratio": 5,
+            "dropped_char_dup_ratio": 137,
+            "dropped_line_punct_ratio": 2
+        }
+    },
+    {
+        "name": "\ud83d\udcbd - WRITER: \ud83d\udc3f Jsonl",
+        "time_stats": {
+            "total": 0.39862200799825587,
+            "n": 809,
+            "mean": 0.0004927342496888203,
+            "variance": 1.3433708971355891e-06,
+            "std_dev": 0.0011590387815494307,
+            "min": 7.092900000316149e-05,
+            "max": 0.01204350099999374,
+            "total_human": "0.40 seconds",
+            "mean_human": "0.49 milliseconds",
+            "std_dev_human": "1.16 milliseconds",
+            "min_human": "0.07 milliseconds",
+            "max_human": "12.04 milliseconds"
+        },
+        "stats": {
+            "XXXXX.jsonl.gz": 809,
+            "total": 809,
+            "doc_len": {
+                "total": 2895508,
+                "n": 809,
+                "mean": 3579.1199011124854,
+                "variance": 34403302.24426935,
+                "std_dev": 5865.432826677785,
+                "min": 144,
+                "max": 96973
+            }
+        }
+    }
+]

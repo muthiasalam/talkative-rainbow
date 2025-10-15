@@ -1,0 +1,62 @@
+{
+    "pipeline": [
+        {
+            "limit": -1,
+            "skip": 0,
+            "text_key": "text",
+            "id_key": "id",
+            "adapter": "<bound method BaseReader._default_adapter of \ud83d\udcd6 - READER: \ud83d\udc3f Jsonl>",
+            "_empty_warning": false,
+            "default_metadata": null,
+            "data_folder": "DataFolder(path='/content/dummy_data/filtered_output.jsonl', fs=<fsspec.implementations.local.LocalFileSystem object at 0x7abfac1d7b90>)",
+            "paths_file": null,
+            "recursive": true,
+            "glob_pattern": null,
+            "shuffle_files": false,
+            "file_progress": false,
+            "doc_progress": false,
+            "compression": "infer"
+        },
+        {
+            "tokenizer_name_or_path": "gpt2",
+            "eos_token": null,
+            "post_processor": null,
+            "count_eos_token": false,
+            "batch_size": 10000
+        },
+        {
+            "data_folder": "DataFolder(path='/content/dummy_data/minhash/remove_ids', fs=<fsspec.implementations.local.LocalFileSystem object at 0x7abfac1d7b90>)",
+            "exclusion_writer": null,
+            "load_cluster_ids": false,
+            "load_cluster_sizes": false,
+            "lines_to_buffer": 5
+        },
+        {
+            "remove_emails": true,
+            "remove_ips": true,
+            "emails_replacer": "<datatrove.pipeline.formatters.pii.PIIReplacer object at 0x7abe7e119280>",
+            "ip_replacer": "<datatrove.pipeline.formatters.pii.PIIReplacer object at 0x7abe7e167b90>"
+        },
+        {
+            "compression": "gzip",
+            "output_folder": "DataFolder(path='/content/dummy_data/minhash/final_output/deduped_output.jsonl', fs=<fsspec.implementations.local.LocalFileSystem object at 0x7abfac1d7b90>)",
+            "max_file_size": -1,
+            "file_id_counter": {},
+            "output_filename": "<string.Template object at 0x7abea7ff4890>",
+            "output_mg": "<datatrove.io.OutputFileManager object at 0x7abea7ff4230>",
+            "adapter": "<bound method DiskWriter._default_adapter of \ud83d\udcbd - WRITER: \ud83d\udc3f Jsonl>",
+            "expand_metadata": false
+        }
+    ],
+    "logging_dir": "DataFolder(path='/content/dummy_data/logs/minhash/final_output', fs=<fsspec.implementations.local.LocalFileSystem object at 0x7abfac1d7b90>)",
+    "skip_completed": true,
+    "randomize_start_duration": 0,
+    "tasks": 1,
+    "workers": 1,
+    "start_method": "forkserver",
+    "local_tasks": 1,
+    "local_rank_offset": 0,
+    "depends": null,
+    "_launched": true,
+    "world_size": 1
+}

@@ -1,0 +1,141 @@
+[
+    {
+        "name": "\ud83d\udcd6 - READER: \ud83d\udc3f Jsonl",
+        "time_stats": {
+            "total": 0.021438683000724268,
+            "n": 809,
+            "mean": 2.6500226206086838e-05,
+            "variance": 2.1088550395060387e-09,
+            "std_dev": 4.592227171543279e-05,
+            "min": 5.561999842029763e-06,
+            "max": 0.0009017220004352566,
+            "total_human": "0.02 seconds",
+            "mean_human": "0.03 milliseconds",
+            "std_dev_human": "0.05 milliseconds",
+            "min_human": "0.01 milliseconds",
+            "max_human": "0.90 milliseconds"
+        },
+        "stats": {
+            "input_files": 1,
+            "doc_len": {
+                "total": 2895508,
+                "n": 809,
+                "mean": 3579.1199011124854,
+                "variance": 34403302.24426935,
+                "std_dev": 5865.432826677785,
+                "min": 144,
+                "max": 96973
+            },
+            "documents": {
+                "total": 809,
+                "mean": 809.0,
+                "unit": "input_file"
+            }
+        }
+    },
+    {
+        "name": "\ud83d\udd22 - TOKENIZER: \ud83d\udcca Counter",
+        "time_stats": {
+            "total": 2.4890699570000834,
+            "mean": 2.4890699570000834,
+            "unit": "batch",
+            "total_human": "2.49 seconds",
+            "mean_human": "2 seconds and 489.07 milliseconds",
+            "std_dev_human": "0 milliseconds",
+            "min_human": "2 seconds and 489.07 milliseconds",
+            "max_human": "2 seconds and 489.07 milliseconds"
+        },
+        "stats": {
+            "tokens": {
+                "total": 612156,
+                "n": 809,
+                "mean": 756.6823238566132,
+                "variance": 1554834.8581153832,
+                "std_dev": 1246.9301737127798,
+                "min": 41,
+                "max": 22272
+            }
+        }
+    },
+    {
+        "name": "\ud83e\udec2 - DEDUP: \ud83c\udfaf MinHash stage 4",
+        "time_stats": {
+            "total": 0.003692481998768926,
+            "n": 809,
+            "mean": 4.564254633830567e-06,
+            "variance": 9.383675172369138e-12,
+            "std_dev": 3.063278500621375e-06,
+            "min": 3.1580002541886643e-06,
+            "max": 3.666299971882836e-05,
+            "total_human": "0 seconds",
+            "mean_human": "0.01 milliseconds",
+            "std_dev_human": "0 milliseconds",
+            "min_human": "0 milliseconds",
+            "max_human": "0.04 milliseconds"
+        },
+        "stats": {
+            "total": 809,
+            "forwarded": 782,
+            "dropped": 27
+        }
+    },
+    {
+        "name": "\u2702\ufe0f - FORMAT: \ud83d\udcde PII",
+        "time_stats": {
+            "total": 0.4646881840030801,
+            "n": 782,
+            "mean": 0.0005942304143261898,
+            "variance": 9.746320989358741e-07,
+            "std_dev": 0.0009872345713840627,
+            "min": 2.4258999928861158e-05,
+            "max": 0.016733466000005137,
+            "total_human": "0.46 seconds",
+            "mean_human": "0.59 milliseconds",
+            "std_dev_human": "0.99 milliseconds",
+            "min_human": "0.02 milliseconds",
+            "max_human": "16.73 milliseconds"
+        },
+        "stats": {
+            "total": 782
+        }
+    },
+    {
+        "name": "\ud83d\udcbd - WRITER: \ud83d\udc3f Jsonl",
+        "time_stats": {
+            "total": 0.3309987259949594,
+            "n": 782,
+            "mean": 0.0004232720281265469,
+            "variance": 1.1380986519502556e-06,
+            "std_dev": 0.0010668170658319333,
+            "min": 2.7975000193691812e-05,
+            "max": 0.012572905000070023,
+            "total_human": "0.33 seconds",
+            "mean_human": "0.42 milliseconds",
+            "std_dev_human": "1.07 milliseconds",
+            "min_human": "0.03 milliseconds",
+            "max_human": "12.57 milliseconds"
+        },
+        "stats": {
+            "XXXXX.jsonl.gz": 782,
+            "total": 782,
+            "doc_len": {
+                "total": 2864332,
+                "n": 782,
+                "mean": 3662.828644501278,
+                "variance": 35360723.34832057,
+                "std_dev": 5946.48832070833,
+                "min": 144,
+                "max": 96965
+            },
+            "doc_len_tokens": {
+                "total": 605853,
+                "n": 782,
+                "mean": 774.7480818414318,
+                "variance": 1597980.9313343454,
+                "std_dev": 1264.112705155021,
+                "min": 41,
+                "max": 22272
+            }
+        }
+    }
+]

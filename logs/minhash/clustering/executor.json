@@ -1,0 +1,42 @@
+{
+    "pipeline": [
+        {
+            "input_folder": "DataFolder(path='/content/dummy_data/minhash/buckets', fs=<fsspec.implementations.local.LocalFileSystem object at 0x7abfac1d7b90>)",
+            "output_folder": "DataFolder(path='/content/dummy_data/minhash/remove_ids', fs=<fsspec.implementations.local.LocalFileSystem object at 0x7abfac1d7b90>)",
+            "config": {
+                "n_grams": 5,
+                "num_buckets": 4,
+                "hashes_per_bucket": 4,
+                "seed": 1,
+                "norm_config": {
+                    "lowercase": true,
+                    "norm_whitespace": true,
+                    "remove_punctuation": true,
+                    "norm_unicode_diacritics": true,
+                    "norm_numbers": true,
+                    "norm_weekdays": false,
+                    "norm_monthnames": false
+                },
+                "hash_config": {
+                    "precision": 64,
+                    "hash_fc": "sha1"
+                }
+            },
+            "save_cluster_id": false,
+            "save_cluster_size": false,
+            "ignore_index_matches": false,
+            "lines_to_buffer": 5
+        }
+    ],
+    "logging_dir": "DataFolder(path='/content/dummy_data/logs/minhash/clustering', fs=<fsspec.implementations.local.LocalFileSystem object at 0x7abfac1d7b90>)",
+    "skip_completed": true,
+    "randomize_start_duration": 0,
+    "tasks": 1,
+    "workers": 1,
+    "start_method": "forkserver",
+    "local_tasks": 1,
+    "local_rank_offset": 0,
+    "depends": null,
+    "_launched": true,
+    "world_size": 1
+}

@@ -1,0 +1,60 @@
+{
+    "pipeline": [
+        {
+            "limit": -1,
+            "skip": 0,
+            "text_key": "text",
+            "id_key": "id",
+            "adapter": "<bound method BaseReader._default_adapter of \ud83d\udcd6 - READER: \ud83d\udc3f Jsonl>",
+            "_empty_warning": false,
+            "default_metadata": null,
+            "data_folder": "DataFolder(path='/content/dummy_data/filtered_output.jsonl', fs=<fsspec.implementations.local.LocalFileSystem object at 0x7abfac1d7b90>)",
+            "paths_file": null,
+            "recursive": true,
+            "glob_pattern": null,
+            "shuffle_files": false,
+            "file_progress": false,
+            "doc_progress": false,
+            "compression": "infer"
+        },
+        {
+            "output_folder": "DataFolder(path='/content/dummy_data/minhash/signatures', fs=<fsspec.implementations.local.LocalFileSystem object at 0x7abfac1d7b90>)",
+            "config": {
+                "n_grams": 5,
+                "num_buckets": 4,
+                "hashes_per_bucket": 4,
+                "seed": 1,
+                "norm_config": {
+                    "lowercase": true,
+                    "norm_whitespace": true,
+                    "remove_punctuation": true,
+                    "norm_unicode_diacritics": true,
+                    "norm_numbers": true,
+                    "norm_weekdays": false,
+                    "norm_monthnames": false
+                },
+                "hash_config": {
+                    "precision": 64,
+                    "hash_fc": "sha1"
+                }
+            },
+            "num_hashes": 16,
+            "_parameters": null,
+            "_hash_func": "<function sha1_hash64 at 0x7abfaf199300>",
+            "language": "eng",
+            "word_tokenizer": "<datatrove.utils.word_tokenizers.SpaCyTokenizer object at 0x7abf8b617f50>",
+            "skip_existing_sigs": false
+        }
+    ],
+    "logging_dir": "DataFolder(path='/content/dummy_data/logs/minhash/signatures', fs=<fsspec.implementations.local.LocalFileSystem object at 0x7abfac1d7b90>)",
+    "skip_completed": true,
+    "randomize_start_duration": 0,
+    "tasks": 1,
+    "workers": 1,
+    "start_method": "forkserver",
+    "local_tasks": 1,
+    "local_rank_offset": 0,
+    "depends": null,
+    "_launched": true,
+    "world_size": 1
+}

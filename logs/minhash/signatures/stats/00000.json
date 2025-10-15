@@ -1,0 +1,51 @@
+[
+    {
+        "name": "\ud83d\udcd6 - READER: \ud83d\udc3f Jsonl",
+        "time_stats": {
+            "total": 0.05201726100176529,
+            "n": 809,
+            "mean": 6.429822126299775e-05,
+            "variance": 8.61035840607994e-10,
+            "std_dev": 2.9343412218213377e-05,
+            "min": 2.8454999892346677e-05,
+            "max": 0.00044261199991524336,
+            "total_human": "0.05 seconds",
+            "mean_human": "0.06 milliseconds",
+            "std_dev_human": "0.03 milliseconds",
+            "min_human": "0.03 milliseconds",
+            "max_human": "0.44 milliseconds"
+        },
+        "stats": {
+            "input_files": 1,
+            "doc_len": {
+                "total": 2895508,
+                "n": 809,
+                "mean": 3579.1199011124854,
+                "variance": 34403302.24426935,
+                "std_dev": 5865.432826677785,
+                "min": 144,
+                "max": 96973
+            },
+            "documents": {
+                "total": 809,
+                "mean": 809.0,
+                "unit": "input_file"
+            }
+        }
+    },
+    {
+        "name": "\ud83e\udec2 - DEDUP: \ud83c\udfaf MinHash stage 1",
+        "time_stats": {
+            "total": 12.714871951000305,
+            "mean": 12.714871951000305,
+            "total_human": "12.71 seconds",
+            "mean_human": "12 seconds and 714.87 milliseconds",
+            "std_dev_human": "0 milliseconds",
+            "min_human": "12 seconds and 714.87 milliseconds",
+            "max_human": "12 seconds and 714.87 milliseconds"
+        },
+        "stats": {
+            "total": 809
+        }
+    }
+]
